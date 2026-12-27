@@ -89,3 +89,15 @@ footer {
     font-size: 110%;
     transition: font-size 0,2s;
 }
+#Projects_button:hover{
+    font-size: 110%;
+    transition: font-size 0,2s;
+}
+#Skills_button:hover{
+    font-size: 110%;
+    transition: font-size 0,2s;
+}
+#Interests_button:hover{
+    font-size: 110%;
+    transition: font-size 0,2s;
+}
