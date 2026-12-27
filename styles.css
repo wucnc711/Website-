@@ -80,3 +80,12 @@ table, td, th {
 footer {
 
 }
+#Home_button:hover{
+    font-size: 110%;
+    transition: font-size 0,2s;
+}
+
+#Courses_button:hover{
+    font-size: 110%;
+    transition: font-size 0,2s;
+}
